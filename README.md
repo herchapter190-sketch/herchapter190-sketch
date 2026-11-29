@@ -54,7 +54,7 @@ You import a sales file, and it shows who your best customers are, who is drifti
 
 `Python` `FastAPI` `SQLite` `pandas` `React` `TypeScript` `three.js`
 
-**[Live demo](https://customeriq-demo-1r3k.onrender.com)** &nbsp;·&nbsp; **[Repository](https://github.com/herchapter190-sketch/customeriq)**
+**[Live demo](https://customeriq-demo-1r3k.onrender.com)**
 <br><sub>The demo is read-only and uses synthetic data. It runs on a free host, so the first load can take up to a minute.</sub>
 
 <br>
@@ -73,7 +73,7 @@ You design a desk setup or a room in interactive 3D, right in the browser. There
 
 `TypeScript` `React` `three.js` `React Three Fiber` `GSAP` `Vite`
 
-**[Live demo](https://space-studio-seven.vercel.app)** &nbsp;·&nbsp; **[Repository](https://github.com/herchapter190-sketch/Space-Studio)**
+**[Live demo](https://space-studio-seven.vercel.app)**
 <br><sub>The animation above is a screen recording. Open the live demo to try it in 3D.</sub>
 
 <br>
@@ -99,8 +99,6 @@ This app turns sales and expense spreadsheets into traceable business insight. E
 <img src="assets/excel-dashboard.jpg" width="100%" alt="Excel executive summary dashboard with revenue and profit KPIs, monthly trend, top countries and slicers">
 
 A one-page profitability dashboard for a year of sales, built with pivot tables, pivot charts, slicers and a map chart.
-
-**[Repository](https://github.com/herchapter190-sketch/Ecxel_Sales_Dashboard_Project)**
 
 <br>
 
