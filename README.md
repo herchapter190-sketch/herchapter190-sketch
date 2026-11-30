@@ -5,7 +5,7 @@
 <h1 align="center">Abia Iqbal</h1>
 
 <p align="center">
-  <b>Full-Stack Developer &nbsp;·&nbsp; Immersive 3D Web Experiences</b>
+  <b>Data Analyst &nbsp;|&nbsp; Business Intelligence &amp; AI Automation &nbsp;|&nbsp; Exploring Immersive 3D Web Experiences</b>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 <br>
 
-I build complete web applications, from the database and API to the interface, and I like to add 3D where it helps people understand or enjoy what they are looking at.
+I'm interested in turning data into meaningful business insights, building AI-powered business workflows, and exploring creative 3D web experiences using modern technologies.
 
 My recent work includes a customer analytics app with a FastAPI back end, SQL on SQLite and a React front end. It also includes a browser-based 3D room designer built with three.js and React Three Fiber, and a local-first business analytics tool written in Python and Streamlit. I care about honest numbers, careful data handling, accessible interfaces and pages that still work on a phone.
 
