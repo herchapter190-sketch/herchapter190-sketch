@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://personal-portfolio-theta-two-91.vercel.app">Portfolio</a> &nbsp;·&nbsp;
   <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
   <a href="https://customeriq-demo-1r3k.onrender.com">CustomerIQ demo</a> &nbsp;·&nbsp;
   <a href="https://space-studio-seven.vercel.app">Space Studio demo</a>
