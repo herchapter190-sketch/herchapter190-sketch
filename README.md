@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
-  <a href="https://customeriq-demo-1r3k.onrender.com">CustomerIQ demo</a> &nbsp;·&nbsp;
+  <a href="https://customeriq-three.vercel.app">CustomerIQ demo</a> &nbsp;·&nbsp;
   <a href="https://space-studio-seven.vercel.app">Space Studio demo</a>
 </p>
 
@@ -41,7 +41,7 @@ These are the tools used in the projects below.
 
 ### 01 · CustomerIQ: customer analytics and business intelligence
 
-<a href="https://customeriq-demo-1r3k.onrender.com">
+<a href="https://customeriq-three.vercel.app">
   <img src="assets/customeriq.jpg" width="100%" alt="CustomerIQ Executive Overview in 3D Exploration mode: revenue KPIs beside a rotating customer-base sculpture">
 </a>
 
@@ -54,8 +54,8 @@ You import a sales file, and it shows who your best customers are, who is drifti
 
 `Python` `FastAPI` `SQLite` `pandas` `React` `TypeScript` `three.js`
 
-**[Live demo](https://customeriq-demo-1r3k.onrender.com)**
-<br><sub>The demo is read-only and uses synthetic data. It runs on a free host, so the first load can take up to a minute.</sub>
+**[Live demo](https://customeriq-three.vercel.app)**
+<br><sub>The demo is read-only and uses synthetic data. After a quiet spell, the first request can take a few seconds.</sub>
 
 <br>
 
