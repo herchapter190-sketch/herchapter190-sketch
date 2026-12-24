@@ -114,7 +114,7 @@ A one-page profitability dashboard for a year of sales, built with pivot tables,
   <a href="https://zara-and-ayaan.abiaiqbal.workers.dev"><img src="assets/wedding-envelope-green.jpg" width="260" alt="A green envelope closed with a gold wax seal, surrounded by dark red peonies"></a>
 </p>
 
-This is a wedding invitation website you open by tapping the wax seal on a green envelope. It works in English and Urdu, with a countdown, event details, calendar links and a WhatsApp reply button.
+This is a wedding invitation website you open by tapping the wax seal on a green envelope. It works in English and Urdu, with a countdown, event details and calendar links.
 
 `HTML` `CSS` `JavaScript` `three.js`
 
