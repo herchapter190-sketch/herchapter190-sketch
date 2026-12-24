@@ -5,21 +5,26 @@
 <h1 align="center">Abia Iqbal</h1>
 
 <p align="center">
-  <b>Data Analyst &nbsp;|&nbsp; Business Intelligence &amp; AI Automation &nbsp;|&nbsp; Exploring Immersive 3D Web Experiences</b>
+  <b>Web &amp; Automation Developer &nbsp;|&nbsp; Interactive Websites &nbsp;|&nbsp; Data Dashboards</b>
 </p>
 
 <p align="center">
-  <a href="https://personal-portfolio-theta-two-91.vercel.app">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://abiaiqbal.netlify.app">Portfolio</a> &nbsp;·&nbsp;
   <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
-  <a href="https://customeriq-demo-1r3k.onrender.com">CustomerIQ demo</a> &nbsp;·&nbsp;
-  <a href="https://space-studio-seven.vercel.app">Space Studio demo</a>
+  <a href="https://customeriq.abiaiqbal.workers.dev">CustomerIQ demo</a> &nbsp;·&nbsp;
+  <a href="https://space-studio.abiaiqbal.workers.dev">Space Studio demo</a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/abia-iqbal-217283443/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:abiaiqbal56@gmail.com">abiaiqbal56@gmail.com</a>
 </p>
 
 <br>
 
-I'm interested in turning data into meaningful business insights, building AI-powered business workflows, and exploring creative 3D web experiences using modern technologies.
+Hi, I'm Abia. I build interactive websites and data dashboards, and I like using automation to cut down on manual work.
 
-My recent work includes a customer analytics app with a FastAPI back end, SQL on SQLite and a React front end. It also includes a browser-based 3D room designer built with three.js and React Three Fiber, and a local-first business analytics tool written in Python and Streamlit. I care about honest numbers, careful data handling, accessible interfaces and pages that still work on a phone.
+My recent projects include a customer analytics app with a FastAPI back end, SQL on SQLite and a React front end. There is also a 3D room designer that runs in the browser, an interactive wedding invitation, and a business analytics tool written in Python and Streamlit. I am still learning with every project. I care about honest numbers, careful data handling and pages that work well on a phone.
 
 <br>
 
@@ -42,7 +47,7 @@ These are the tools used in the projects below.
 
 ### 01 · CustomerIQ: customer analytics and business intelligence
 
-<a href="https://customeriq-demo-1r3k.onrender.com">
+<a href="https://customeriq.abiaiqbal.workers.dev">
   <img src="assets/customeriq.jpg" width="100%" alt="CustomerIQ Executive Overview in 3D Exploration mode: revenue KPIs beside a rotating customer-base sculpture">
 </a>
 
@@ -55,14 +60,14 @@ You import a sales file, and it shows who your best customers are, who is drifti
 
 `Python` `FastAPI` `SQLite` `pandas` `React` `TypeScript` `three.js`
 
-**[Live demo](https://customeriq-demo-1r3k.onrender.com)**
-<br><sub>The demo is read-only and uses synthetic data. It runs on a free host, so the first load can take up to a minute.</sub>
+**[Live demo](https://customeriq.abiaiqbal.workers.dev)**
+<br><sub>The demo is read-only and uses synthetic data.</sub>
 
 <br>
 
 ### 02 · Space Studio: 3D desk and room designer
 
-<a href="https://space-studio-seven.vercel.app">
+<a href="https://space-studio.abiaiqbal.workers.dev">
   <img src="assets/space-studio-demo.gif" width="100%" alt="Screen recording of a design being edited in Space Studio">
 </a>
 
@@ -74,7 +79,7 @@ You design a desk setup or a room in interactive 3D, right in the browser. There
 
 `TypeScript` `React` `three.js` `React Three Fiber` `GSAP` `Vite`
 
-**[Live demo](https://space-studio-seven.vercel.app)**
+**[Live demo](https://space-studio.abiaiqbal.workers.dev)**
 <br><sub>The animation above is a screen recording. Open the live demo to try it in 3D.</sub>
 
 <br>
@@ -91,7 +96,7 @@ This app turns sales and expense spreadsheets into traceable business insight. E
 
 `Python` `Streamlit` `pandas` `Plotly` `ReportLab` `pytest`
 
-**[Repository](https://github.com/herchapter190-sketch/BusinessPulse)** &nbsp;·&nbsp; Runs locally (no hosted demo)
+**[Repository](https://github.com/abiaiqbal/BusinessPulse)** &nbsp;·&nbsp; Runs locally (no hosted demo)
 
 <br>
 
@@ -103,15 +108,18 @@ A one-page profitability dashboard for a year of sales, built with pivot tables,
 
 <br>
 
-### 05 · Wedding Invitation: interactive concept design
+### 05 · Zara & Ayaan: interactive wedding invitation
 
 <p align="center">
-  <a href="https://amira-yusuf-wedding.vercel.app"><img src="assets/wedding-envelope.jpg" width="260" alt="A burgundy envelope closed with a rose wax seal"></a>
+  <a href="https://zara-and-ayaan.abiaiqbal.workers.dev"><img src="assets/wedding-envelope-green.jpg" width="260" alt="A green envelope closed with a gold wax seal, surrounded by dark red peonies"></a>
 </p>
 
-This is a single-page invitation you open by breaking a wax seal. It uses no framework, only HTML, CSS, vanilla JavaScript, Canvas 2D and SVG. It was made as a design piece, not for a real event.
+This is a wedding invitation website you open by tapping the wax seal on a green envelope. It works in English and Urdu, with a countdown, event details, calendar links and a WhatsApp reply button.
 
-**[Live page](https://amira-yusuf-wedding.vercel.app)** &nbsp;·&nbsp; **[Repository](https://github.com/herchapter190-sketch/wedding-invitation)**
+`HTML` `CSS` `JavaScript` `three.js`
+
+**[Live demo](https://zara-and-ayaan.abiaiqbal.workers.dev)**
+<br><sub>This is a demo with sample names and event details.</sub>
 
 <br>
 
