@@ -24,7 +24,7 @@
 
 Hi, I'm Abia. I build interactive websites and data dashboards, and I like using automation to cut down on manual work.
 
-My recent projects include a customer analytics app with a FastAPI back end, SQL on SQLite and a React front end. There is also a 3D room designer that runs in the browser and a business analytics tool written in Python and Streamlit. I am still learning with every project. I care about honest numbers, careful data handling and pages that work well on a phone.
+My recent projects include a customer analytics app with a FastAPI back end, SQL on SQLite and a React front end. There is also a 3D room designer that runs in the browser, an interactive wedding invitation, and a business analytics tool written in Python and Streamlit. I am still learning with every project. I care about honest numbers, careful data handling and pages that work well on a phone.
 
 <br>
 
@@ -105,6 +105,20 @@ This app turns sales and expense spreadsheets into traceable business insight. E
 <img src="assets/excel-dashboard.jpg" width="100%" alt="Excel executive summary dashboard with revenue and profit KPIs, monthly trend, top countries and slicers">
 
 A one-page profitability dashboard for a year of sales, built with pivot tables, pivot charts, slicers and a map chart.
+
+<br>
+
+### 05 · Zara & Ayaan: interactive wedding invitation
+
+<p align="center">
+  <img src="assets/wedding-envelope-green.jpg" width="260" alt="A green envelope closed with a gold wax seal, surrounded by dark red peonies">
+</p>
+
+This is a wedding invitation website you open by tapping the wax seal on a green envelope. It works in English and Urdu, with a countdown, event details and calendar links.
+
+`HTML` `CSS` `JavaScript` `three.js`
+
+<sub>This was made as a demo. The live demo is not available.</sub>
 
 <br>
 
